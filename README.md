@@ -244,9 +244,3 @@ Do not run dense simulations, archive regeneration, or hardware-facing scripts u
 The released software code is distributed under the MIT License. See [LICENSE](LICENSE) for details.
 
 The thesis manuscript, media, experimental data, third-party material, and generated figures may be subject to separate copyright or repository notices. Do not assume that the MIT License applies to every non-code artefact unless it is explicitly released under the same license.
-
----
-
-## Stargazers Over Time
-[![Stargazers over time light](https://starchart.cc/GH-X-ST/Nausicaa.svg?background=%2300000000&axis=%230a1219&line=%2310bcff)](https://starchart.cc/GH-X-ST/Nausicaa#gh-light-mode-only)
-[![Stargazers over time dark](https://starchart.cc/GH-X-ST/Nausicaa.svg?background=%2300000000&axis=%23ffffff&line=%2310bcff)](https://starchart.cc/GH-X-ST/Nausicaa#gh-dark-mode-only)
