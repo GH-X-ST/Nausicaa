@@ -24,9 +24,9 @@
 <p align="center">
   <a href="LICENSE">
     <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/badge/License-MIT-ff1423?style=for-the-badge&labelColor=0d1117">
-      <source media="(prefers-color-scheme: light)" srcset="https://img.shields.io/badge/License-MIT-750014?style=for-the-badge&labelColor=ffffff">
-      <img src="https://img.shields.io/badge/License-MIT-2ea043?style=for-the-badge&labelColor=ffffff" alt="License: MIT">
+      <source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/badge/License-MITNC--1.0-ff1423?style=for-the-badge&labelColor=0d1117">
+      <source media="(prefers-color-scheme: light)" srcset="https://img.shields.io/badge/License-MITNC--1.0-750014?style=for-the-badge&labelColor=ffffff">
+      <img src="https://img.shields.io/badge/License-MITNC--1.0-2ea043?style=for-the-badge&labelColor=ffffff" alt="License: MITNC-1.0">
     </picture>
   </a>
   <picture>
@@ -240,7 +240,6 @@ Use the thesis chapter or appendix to choose the relevant repository folder:
 Do not run dense simulations, archive regeneration, or hardware-facing scripts unless you want to regenerate those artefacts.
 
 ### License
+This repository uses the [MIT + NO CLAUDE License (MITNC-1.0)](LICENSE). It covers the code, thesis manuscript, design files, figures, data, and other materials that Hanchen Li has the right to license here.
 
-The released software code is distributed under the MIT License. See [LICENSE](LICENSE) for details.
-
-The thesis manuscript, media, experimental data, third-party material, and generated figures may be subject to separate copyright or repository notices. Do not assume that the MIT License applies to every non-code artefact unless it is explicitly released under the same license.
+Third-party materials, including the Vicon DataStream SDK and its examples, remain subject to their own terms. Separate license notices take precedence for the files they cover.
